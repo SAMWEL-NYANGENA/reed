@@ -1,0 +1,3 @@
+# Project Rules
+- NEVER attempt to read, search, or index the `node_modules` folder.
+- Always check `@src/types` before suggesting new interfaces.
