@@ -1,0 +1,11 @@
+User-agent: *
+Allow: /
+Allow: /browse
+
+# Keep your admin and dashboard private from Google
+Disallow: /admin
+Disallow: /dashboard
+Disallow: /employer
+Disallow: /worker
+
+Sitemap: https://reedsay.com/sitemap.xml
