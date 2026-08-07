@@ -131,7 +131,7 @@ export const KENYAN_COUNTIES = [
 ] as const;
 
 export const COMMON_SKILLS = [
-  "Househelps",
+  "Househelp",
   "Nanny / Childcare",
   "House Cleaning",
   "Cooking",
@@ -145,7 +145,7 @@ export const COMMON_SKILLS = [
   "Carpentry",
   "Painting",
   "Mechanic",
-  "Watchman / Watchwoman",
+  "Security Guard",
   "Movers",
   "Appliance repair",
   "General handymen",
